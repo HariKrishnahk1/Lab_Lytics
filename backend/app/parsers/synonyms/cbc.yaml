@@ -1,0 +1,128 @@
+report_type: CBC
+display_name: Complete Blood Count
+version: "1.0.0"
+keywords:
+  - complete blood count
+  - cbc
+  - hemogram
+  - blood picture
+  - hemoglobin
+  - white blood cell
+  - platelet
+tests:
+  hemoglobin:
+    display_name: Hemoglobin
+    standard_unit: g/dL
+    sort_order: 1
+    synonyms:
+      - hemoglobin
+      - haemoglobin
+      - hb
+      - hgb
+      - hb%
+  rbc_count:
+    display_name: RBC Count
+    standard_unit: 10^6/uL
+    sort_order: 2
+    synonyms:
+      - rbc count
+      - rbc
+      - total rbc
+      - red blood cell count
+      - erythrocytes
+  wbc_count:
+    display_name: WBC Count
+    standard_unit: 10^3/uL
+    sort_order: 3
+    synonyms:
+      - wbc count
+      - wbc
+      - total wbc
+      - total leukocyte count
+      - tlc
+      - white blood cell count
+      - leukocytes
+  hematocrit:
+    display_name: Hematocrit (PCV)
+    standard_unit: "%"
+    sort_order: 4
+    synonyms:
+      - hematocrit
+      - haematocrit
+      - pcv
+      - hct
+      - packed cell volume
+  mcv:
+    display_name: MCV
+    standard_unit: fL
+    sort_order: 5
+    synonyms:
+      - mcv
+      - mean corpuscular volume
+  mch:
+    display_name: MCH
+    standard_unit: pg
+    sort_order: 6
+    synonyms:
+      - mch
+      - mean corpuscular hemoglobin
+      - mean corpuscular haemoglobin
+  mchc:
+    display_name: MCHC
+    standard_unit: g/dL
+    sort_order: 7
+    synonyms:
+      - mchc
+      - mean corpuscular hemoglobin concentration
+  rdw:
+    display_name: RDW
+    standard_unit: "%"
+    sort_order: 8
+    synonyms:
+      - rdw
+      - rdw-cv
+      - red cell distribution width
+  platelets:
+    display_name: Platelet Count
+    standard_unit: 10^3/uL
+    sort_order: 9
+    synonyms:
+      - platelet count
+      - platelets
+      - plt
+      - thrombocytes
+  neutrophils:
+    display_name: Neutrophils
+    standard_unit: "%"
+    sort_order: 10
+    synonyms:
+      - neutrophils
+      - polymorphs
+  lymphocytes:
+    display_name: Lymphocytes
+    standard_unit: "%"
+    sort_order: 11
+    synonyms:
+      - lymphocytes
+      - lymph
+  monocytes:
+    display_name: Monocytes
+    standard_unit: "%"
+    sort_order: 12
+    synonyms:
+      - monocytes
+      - mono
+  eosinophils:
+    display_name: Eosinophils
+    standard_unit: "%"
+    sort_order: 13
+    synonyms:
+      - eosinophils
+      - eos
+  basophils:
+    display_name: Basophils
+    standard_unit: "%"
+    sort_order: 14
+    synonyms:
+      - basophils
+      - baso

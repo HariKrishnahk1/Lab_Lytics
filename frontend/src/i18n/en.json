@@ -1,0 +1,38 @@
+{
+  "appName": "LABLYTICS",
+  "tagline": "Read, Verify & Track Your Lab Reports Safely",
+  "disclaimerTitle": "Important Safety Notice",
+  "disclaimer": "LABLYTICS only helps you read and track values printed on your lab report. It does not diagnose conditions or recommend treatment. Please consult a qualified doctor for interpretation.",
+  "nav": {
+    "dashboard": "Dashboard",
+    "upload": "Upload Report",
+    "reports": "My Reports",
+    "trends": "Trends",
+    "profile": "Profile & Settings",
+    "admin": "Admin Portal",
+    "signIn": "Sign In",
+    "register": "Create Account",
+    "signOut": "Sign Out"
+  },
+  "landing": {
+    "heroTitle": "Understand what is printed on your lab report — clearly and privately.",
+    "heroSubtitle": "Upload PDF or image lab reports, review every extracted number side by side, and track how your values change over time using only the reference ranges printed on your reports.",
+    "ctaStart": "Get Started Free",
+    "ctaSignIn": "Sign In"
+  },
+  "dashboard": {
+    "title": "Your Dashboard",
+    "totalReports": "Total Reports",
+    "verifiedReports": "Verified Reports",
+    "pendingVerification": "Needs Verification",
+    "lastUpload": "Last Upload",
+    "quickActions": "Quick Actions",
+    "recentReports": "Recent Reports"
+  },
+  "trends": {
+    "title": "Value Trends Over Time",
+    "selectTest": "Choose a test to track",
+    "needMore": "Upload another report to see trends.",
+    "notEnoughMl": "Not enough data for statistical comparison."
+  }
+}

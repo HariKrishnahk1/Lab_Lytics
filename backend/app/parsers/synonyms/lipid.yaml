@@ -1,0 +1,75 @@
+report_type: LIPID
+display_name: Lipid Profile
+version: "1.0.0"
+keywords:
+  - lipid profile
+  - lipid panel
+  - cholesterol
+  - triglycerides
+  - hdl
+  - ldl
+  - vldl
+tests:
+  total_cholesterol:
+    display_name: Total Cholesterol
+    standard_unit: mg/dL
+    sort_order: 1
+    synonyms:
+      - total cholesterol
+      - cholesterol total
+      - serum cholesterol
+      - cholesterol
+  triglycerides:
+    display_name: Triglycerides
+    standard_unit: mg/dL
+    sort_order: 2
+    synonyms:
+      - triglycerides
+      - triglyceride
+      - tg
+      - trigs
+      - serum triglycerides
+  hdl_cholesterol:
+    display_name: HDL Cholesterol
+    standard_unit: mg/dL
+    sort_order: 3
+    synonyms:
+      - hdl cholesterol
+      - hdl
+      - hdl-c
+      - cholesterol hdl
+  ldl_cholesterol:
+    display_name: LDL Cholesterol
+    standard_unit: mg/dL
+    sort_order: 4
+    synonyms:
+      - ldl cholesterol
+      - ldl
+      - ldl-c
+      - cholesterol ldl
+      - direct ldl
+  vldl_cholesterol:
+    display_name: VLDL Cholesterol
+    standard_unit: mg/dL
+    sort_order: 5
+    synonyms:
+      - vldl cholesterol
+      - vldl
+      - vldl-c
+  non_hdl_cholesterol:
+    display_name: Non-HDL Cholesterol
+    standard_unit: mg/dL
+    sort_order: 6
+    synonyms:
+      - non-hdl cholesterol
+      - non hdl cholesterol
+      - non-hdl
+  tc_hdl_ratio:
+    display_name: Total Cholesterol / HDL Ratio
+    standard_unit: ratio
+    sort_order: 7
+    synonyms:
+      - total cholesterol/hdl ratio
+      - tc/hdl ratio
+      - chol/hdl ratio
+      - tc / hdl ratio

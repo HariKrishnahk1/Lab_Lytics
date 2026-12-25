@@ -1,0 +1,82 @@
+report_type: KFT
+display_name: Kidney Function Test
+version: "1.0.0"
+keywords:
+  - kidney function test
+  - kft
+  - renal function test
+  - rft
+  - creatinine
+  - urea
+  - bun
+  - uric acid
+tests:
+  creatinine:
+    display_name: Serum Creatinine
+    standard_unit: mg/dL
+    sort_order: 1
+    synonyms:
+      - serum creatinine
+      - creatinine
+      - creat
+      - s. creatinine
+      - s creatinine
+  urea:
+    display_name: Blood Urea
+    standard_unit: mg/dL
+    sort_order: 2
+    synonyms:
+      - blood urea
+      - urea
+      - serum urea
+  bun:
+    display_name: Blood Urea Nitrogen (BUN)
+    standard_unit: mg/dL
+    sort_order: 3
+    synonyms:
+      - blood urea nitrogen
+      - bun
+      - urea nitrogen
+  uric_acid:
+    display_name: Uric Acid
+    standard_unit: mg/dL
+    sort_order: 4
+    synonyms:
+      - uric acid
+      - serum uric acid
+      - s. uric acid
+  sodium:
+    display_name: Sodium (Na+)
+    standard_unit: mmol/L
+    sort_order: 5
+    synonyms:
+      - sodium
+      - na
+      - na+
+      - serum sodium
+  potassium:
+    display_name: Potassium (K+)
+    standard_unit: mmol/L
+    sort_order: 6
+    synonyms:
+      - potassium
+      - k
+      - k+
+      - serum potassium
+  chloride:
+    display_name: Chloride (Cl-)
+    standard_unit: mmol/L
+    sort_order: 7
+    synonyms:
+      - chloride
+      - cl
+      - cl-
+      - serum chloride
+  egfr:
+    display_name: eGFR
+    standard_unit: mL/min/1.73m2
+    sort_order: 8
+    synonyms:
+      - egfr
+      - estimated gfr
+      - gfr

@@ -1,0 +1,38 @@
+{
+  "appName": "LABLYTICS",
+  "tagline": "உங்கள் ஆய்வக அறிக்கைகளை பாதுகாப்பாகப் படிக்க, சரிபார்க்க மற்றும் கண்காணிக்க",
+  "disclaimerTitle": "முக்கிய பாதுகாப்பு அறிவிப்பு",
+  "disclaimer": "LABLYTICS only helps you read and track values printed on your lab report. It does not diagnose conditions or recommend treatment. Please consult a qualified doctor for interpretation.",
+  "nav": {
+    "dashboard": "முகப்புப் பலகை",
+    "upload": "அறிக்கை பதிவேற்று",
+    "reports": "எனது அறிக்கைகள்",
+    "trends": "போக்குகள்",
+    "profile": "சுயவிவரம் & அமைப்புகள்",
+    "admin": "நிர்வாகத் தளம்",
+    "signIn": "உள்நுழைக",
+    "register": "கணக்கை உருவாக்கு",
+    "signOut": "வெளியேறு"
+  },
+  "landing": {
+    "heroTitle": "உங்கள் ஆய்வக அறிக்கையில் உள்ள மதிப்புகளை எளிமையாகப் புரிந்துகொள்ளுங்கள்.",
+    "heroSubtitle": "PDF அல்லது பட வடிவில் உள்ள ஆய்வக அறிக்கைகளைப் பதிவேற்றி, ஒவ்வொரு மதிப்பையும் நேரில் சரிபார்த்து, காலப்போக்கில் ஏற்படும் மாற்றங்களைக் கண்காணிக்கவும்.",
+    "ctaStart": "தொடங்கவும்",
+    "ctaSignIn": "உள்நுழைக"
+  },
+  "dashboard": {
+    "title": "உங்கள் முகப்புப் பலகை",
+    "totalReports": "மொத்த அறிக்கைகள்",
+    "verifiedReports": "சரிபார்க்கப்பட்டவை",
+    "pendingVerification": "சரிபார்ப்பு தேவை",
+    "lastUpload": "கடைசி பதிவேற்றம்",
+    "quickActions": "விரைவு செயல்கள்",
+    "recentReports": "சமீபத்திய அறிக்கைகள்"
+  },
+  "trends": {
+    "title": "காலப்போக்கில் மதிப்புப் போக்குகள்",
+    "selectTest": "கண்காணிக்க வேண்டிய பரிசோதனையைத் தேர்ந்தெடுக்கவும்",
+    "needMore": "Upload another report to see trends.",
+    "notEnoughMl": "Not enough data for statistical comparison."
+  }
+}

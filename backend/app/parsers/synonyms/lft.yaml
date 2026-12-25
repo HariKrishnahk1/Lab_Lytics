@@ -1,0 +1,109 @@
+report_type: LFT
+display_name: Liver Function Test
+version: "1.0.0"
+keywords:
+  - liver function test
+  - lft
+  - hepatic panel
+  - bilirubin
+  - sgpt
+  - sgot
+  - alkaline phosphatase
+tests:
+  total_bilirubin:
+    display_name: Total Bilirubin
+    standard_unit: mg/dL
+    sort_order: 1
+    synonyms:
+      - total bilirubin
+      - bilirubin total
+      - t. bilirubin
+      - tbil
+      - serum bilirubin total
+  direct_bilirubin:
+    display_name: Direct Bilirubin
+    standard_unit: mg/dL
+    sort_order: 2
+    synonyms:
+      - direct bilirubin
+      - bilirubin direct
+      - conjugated bilirubin
+      - dbil
+  indirect_bilirubin:
+    display_name: Indirect Bilirubin
+    standard_unit: mg/dL
+    sort_order: 3
+    synonyms:
+      - indirect bilirubin
+      - bilirubin indirect
+      - unconjugated bilirubin
+  alt:
+    display_name: ALT (SGPT)
+    standard_unit: U/L
+    sort_order: 4
+    synonyms:
+      - alt
+      - sgpt
+      - sgpt (alt)
+      - alt (sgpt)
+      - alanine aminotransferase
+      - alanine transaminase
+  ast:
+    display_name: AST (SGOT)
+    standard_unit: U/L
+    sort_order: 5
+    synonyms:
+      - ast
+      - sgot
+      - sgot (ast)
+      - ast (sgot)
+      - aspartate aminotransferase
+      - aspartate transaminase
+  alp:
+    display_name: Alkaline Phosphatase (ALP)
+    standard_unit: U/L
+    sort_order: 6
+    synonyms:
+      - alkaline phosphatase
+      - alp
+      - alk phos
+      - alk. phosphatase
+  ggt:
+    display_name: GGT
+    standard_unit: U/L
+    sort_order: 7
+    synonyms:
+      - ggt
+      - gamma gt
+      - gamma-glutamyl transferase
+      - gamma glutamyl transferase
+  total_protein:
+    display_name: Total Protein
+    standard_unit: g/dL
+    sort_order: 8
+    synonyms:
+      - total protein
+      - serum protein
+      - protein total
+  albumin:
+    display_name: Albumin
+    standard_unit: g/dL
+    sort_order: 9
+    synonyms:
+      - albumin
+      - serum albumin
+  globulin:
+    display_name: Globulin
+    standard_unit: g/dL
+    sort_order: 10
+    synonyms:
+      - globulin
+      - serum globulin
+  ag_ratio:
+    display_name: A/G Ratio
+    standard_unit: ratio
+    sort_order: 11
+    synonyms:
+      - a/g ratio
+      - albumin/globulin ratio
+      - ag ratio

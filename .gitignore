@@ -1,0 +1,55 @@
+# Uploads and runtime storage (NEVER commit real patient files)
+uploads/
+storage/
+*.enc
+backend/uploads/
+backend/storage/
+
+# Block PDFs and images outside tests/fixtures/synthetic/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.tiff
+*.bmp
+!tests/fixtures/synthetic/**
+
+# Secrets and env files
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/playwright-report/
+frontend/test-results/
+
+# ML artifacts generated locally
+ml/artifacts/*.joblib
+ml/artifacts/*.pkl
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

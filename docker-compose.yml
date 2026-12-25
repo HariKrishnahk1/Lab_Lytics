@@ -1,0 +1,110 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: lablytics-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: lablytics
+      POSTGRES_USER: lablytics
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-CHANGE_ME_DB_PASSWORD}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lablytics -d lablytics"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks:
+      - lablytics-net
+
+  redis:
+    image: redis:7-alpine
+    container_name: lablytics-redis
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    networks:
+      - lablytics-net
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: lablytics-backend
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://lablytics:${POSTGRES_PASSWORD:-CHANGE_ME_DB_PASSWORD}@postgres:5432/lablytics
+      REDIS_URL: redis://redis:6379/0
+      UPLOAD_STORAGE_DIR: /var/lablytics/encrypted_uploads
+      USE_CELERY: ${USE_CELERY:-true}
+    volumes:
+      - encrypted_uploads:/var/lablytics/encrypted_uploads
+      - ./ml:/app/ml:ro
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    command: >
+      sh -c "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8000"
+    networks:
+      - lablytics-net
+
+  worker:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: lablytics-worker
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://lablytics:${POSTGRES_PASSWORD:-CHANGE_ME_DB_PASSWORD}@postgres:5432/lablytics
+      REDIS_URL: redis://redis:6379/0
+      UPLOAD_STORAGE_DIR: /var/lablytics/encrypted_uploads
+      USE_CELERY: "true"
+    volumes:
+      - encrypted_uploads:/var/lablytics/encrypted_uploads
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    command: celery -A app.celery_app:celery_app worker --loglevel=info
+    networks:
+      - lablytics-net
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL:-/api/v1}
+    container_name: lablytics-frontend
+    restart: unless-stopped
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+    networks:
+      - lablytics-net
+
+# HTTPS Deployment Note:
+# In production, place a TLS-terminating reverse proxy (e.g., Caddy, Nginx with
+# Let's Encrypt, or Traefik) in front of `frontend` and `backend`. Force HTTP->HTTPS
+# redirects, enable HSTS, and never expose postgres or redis ports to the public internet.
+
+volumes:
+  postgres_data:
+  encrypted_uploads:
+
+networks:
+  lablytics-net:
+    driver: bridge
